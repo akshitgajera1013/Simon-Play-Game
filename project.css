@@ -1,41 +1,113 @@
-body{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
     text-align: center;
 }
 
-.btn{
-    height:180px;
-    width:180px;
-    border-radius: 20%;
-    border: 10px solid black;
-    margin:1.5rem;
+/* Headings */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
 }
 
-.btn-container{
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+h3 {
+    margin-top: 1rem;
+    color: #ffd369;
+}
+
+/* Game container */
+.btn-container {
     display: flex;
-    justify-content: center;
-    
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 1.5rem;
 }
 
-.first{
-    background-color: #f99b45;
+.line-1,
+.line-2 {
+    display: flex;
+    gap: 1.2rem;
 }
 
-.second{
-    background-color: #d95980;
+/* Game buttons */
+.btn {
+    height: 170px;
+    width: 170px;
+    border-radius: 20px;
+    border: none;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
 
-.third{
-    background-color: #819ff9;
+/* Colors */
+.first {
+    background: linear-gradient(135deg, #ff9a44, #ff5f6d);
 }
 
-.four{
-    background-color: #63aac0;
+.second {
+    background: linear-gradient(135deg, #d66efd, #6f42c1);
 }
 
-.flash{
-    background-color: white;
+.third {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
 }
 
-.userFlash{
-    background-color: green;
+.four {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+/* Hover & click effect */
+.btn:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Game flash */
+.flash {
+    filter: brightness(1.8);
+    box-shadow: 0 0 40px #fff;
+}
+
+/* User click flash */
+.userFlash {
+    box-shadow: 0 0 40px #00ff99;
+    transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .btn {
+        height: 130px;
+        width: 130px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
 }
